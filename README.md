@@ -1,47 +1,100 @@
-# Core STL Containers (Standard Template Library) 
-- Array (additional) ✅ 
-- String (additional) ✅ {13 operations}
-- vector ✅ {12 operations}
-- stack ✅ {5 operations}
-- queue ✅ {6 operations} (Types: priority_queue✅, deque✅)
-- deque ✅ {8 operations}
-- priority_queue ✅ {5 operations}
-- Linked List ✅ {16 operations}
-- set ✅ {9 operations (need to rem)} (Types: multiset , unordered_set✅)
-- multiset ❗❗
-- unordered_set ✅ {7 operations} (it is similar to hashset in java)
-- map ✅ {14 operations} (similar to unordered_map, it just ordered!)
-- multimap ❗❗
-- unordered_map ✅ {14 operations}
-- tuple ✅ {4 operations}
-- pair ✅ {4 operations}
+# Core Java Collections Framework (Equivalent to STL)
 
-# <bits/stdc++.h> includes:
+## Core Collection Types
 
-- `<iostream>`
-- `<vector>`
-- `<string>`
-- `<algorithm>`
-- `<map>`
-- `<set>`
-- `<unordered_map>`
-- `<queue>`
-- `<stack>`
-- `<cmath>`
-- `<climits>`
-- `<cstdio>`
-- `<cstring>`
-- many more...
+- **Array**
+  - Native arrays in Java  
+  - Fixed size  
+  - Stored in contiguous memory  
+  - Example: `int[] arr = new int[10];`
 
+- **String**
+  - Immutable sequence of characters  
+  - Part of `java.lang`  
+  - Mutable alternatives: `StringBuilder`, `StringBuffer`
 
-### It’s a part of C++ Standard Library.
-#### Provides generic classes and functions for common data structures and algorithms.
-#### Containers are one major component of STL — they store objects and data in various ways.
+- **ArrayList**
+  - Dynamic array  
+  - Fast random access  
+  - Equivalent to `vector` in C++
 
-## Main Components of STL
-1. Containers – store data
-- `vector`, `deque`, `list`, `stack`, `queue`, `priority_queue`, `set`, `map`, etc.
-2. Algorithms – perform operations on containers
-- `sort()`, `find()`, `binary_search()`, `for_each()`, etc.
-3. Iterators – provide a way to access container elements 
-- `begin()`, `end()`, `rbegin()`, `rend()`
+- **Stack**
+  - LIFO structure  
+  - Legacy class (extends `Vector`)  
+  - Recommended alternative: `Deque`
+
+- **Queue**
+  - FIFO structure  
+  - Implemented via interfaces  
+  - Common implementations: `LinkedList`, `ArrayDeque`
+
+- **Deque**
+  - Double-ended queue  
+  - Can act as stack or queue  
+  - Implemented using `ArrayDeque`, `LinkedList`
+
+- **PriorityQueue**
+  - Heap-based queue  
+  - By default, min-heap  
+  - Custom ordering using `Comparator`
+
+- **LinkedList**
+  - Doubly linked list  
+  - Implements both `List` and `Deque`  
+  - Slower random access, faster insert/delete
+
+- **Set**
+  - Stores unique elements  
+  - No indexing  
+  - Common implementations: `HashSet`, `LinkedHashSet`, `TreeSet`
+
+- **HashSet**
+  - Unordered  
+  - Uses hashing  
+  - Similar to `unordered_set` in C++
+
+- **TreeSet**
+  - Ordered set  
+  - Implemented using Red-Black Tree  
+  - Similar to `set` in C++
+
+- **Map**
+  - Stores key-value pairs  
+  - Keys are unique  
+
+- **HashMap**
+  - Unordered key-value storage  
+  - Uses hashing  
+  - Similar to `unordered_map` in C++
+
+- **TreeMap**
+  - Ordered map  
+  - Implemented using Red-Black Tree  
+  - Similar to `map` in C++
+
+- **LinkedHashMap**
+  - Maintains insertion order  
+
+- **Pair (No direct built-in)**
+  - Common alternatives:
+    - `AbstractMap.SimpleEntry<K, V>`
+    - Custom class
+    - `Map.Entry`
+
+- **Tuple (No direct built-in)**
+  - Achieved using:
+    - Custom classes
+    - Records (Java 16+)
+    - Third-party libraries
+
+---
+
+## Java Common Imports (Comparable to `<bits/stdc++.h>`)
+
+Java does **not** have a single mega-header like C++.  
+Instead, it relies on packages.
+
+```java
+import java.util.*;
+import java.io.*;
+import java.lang.*;

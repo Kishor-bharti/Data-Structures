@@ -1,3 +1,4 @@
+```cpp
 // Remove all digits from a string
 
 #include <bits/stdc++.h>
@@ -13,3 +14,4 @@ int main() {
 
     cout << result; // "abcde"
 }
+```

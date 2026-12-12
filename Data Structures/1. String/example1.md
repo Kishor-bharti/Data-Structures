@@ -1,3 +1,4 @@
+```cpp
 // Check if a string is palindrome
 
 #include <bits/stdc++.h>
@@ -12,3 +13,4 @@ bool isPalindrome(string s) {
 int main() {
     cout << isPalindrome("level");  // 1 (true)
 }
+```

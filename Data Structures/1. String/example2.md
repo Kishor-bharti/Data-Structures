@@ -1,3 +1,4 @@
+```cpp
 // Count frequency of characters
 
 #include <bits/stdc++.h>
@@ -13,3 +14,4 @@ int main() {
     for (auto [ch, count] : freq)
         cout << ch << " -> " << count << endl;
 }
+```

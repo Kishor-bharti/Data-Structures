@@ -1,3 +1,4 @@
+```cpp
 // WHY C STRING IS IMPORTANT!!!!!
 #include<iostream>
 #include<cstring>
@@ -14,3 +15,4 @@ int main(){
     int res = func1(ch);
     cout<<res;
 }
+```

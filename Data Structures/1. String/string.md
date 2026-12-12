@@ -1,3 +1,4 @@
+```cpp
 // Required import/header
 #include <iostream>
 #include <string>
@@ -61,3 +62,4 @@ int main() {
 */
 
 }
+```

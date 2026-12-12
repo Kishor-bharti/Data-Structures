@@ -1,3 +1,4 @@
+```cpp
 // 🧩 C-Style Arrays in C++ (Classic Arrays)
 
 // ✅ What is an Array?
@@ -157,3 +158,4 @@ int main(){
 
 }
 
+```

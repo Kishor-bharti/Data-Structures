@@ -91,14 +91,17 @@ int main() {
 |  20. | Reverse find     | `s.rfind("str")`              | Last occurrence       |
 |  21. | Access or Safe access | `s[i]` or `s.at(i)`      | Access character or Bounds-checked access |
 
+> To Sort in descending, we have to use a custom comparator greater<int>() that requires to import <functional> header!
+std::sort(v.begin(), v.end(), std::greater<int>());
+
 ## **Header files to remember**
 
 | Header        | Used for                             |
 | ------------- | ------------------------------------ |
 | `<string>`    | `string`, `stoi()`, `to_string()`    |
 | `<algorithm>` | `sort()`, `reverse()`, `transform()` |
-| `<cctype>`    | `toupper()`, `tolower()`             |
-| `<iostream>`  | `cin`, `cout`                        |
+| `<cctype>`    | `toupper()`, `tolower()`, `isalpha()`, `isdigit()`, `isalnum()`     |
+| `<iostream>`  | `cin`, `cout`, `cerr`                |
 
 ## Remember 
 ```cpp

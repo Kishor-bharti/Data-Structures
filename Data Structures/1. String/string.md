@@ -92,7 +92,17 @@ int main() {
 |  21. | Access or Safe access | `s[i]` or `s.at(i)`      | Access character or Bounds-checked access |
 
 > To Sort in descending, we have to use a custom comparator greater`<int>`() that requires to import `<functional>` header!
-std::sort(v.begin(), v.end(), std::greater`<int>`());
+
+```cpp 
+    std::sort(v.begin(), v.end(), std::greater`<int>`());
+```
+> This Lambda function also do the same thing without requiring `<functional>` header! 
+```cpp 
+    std::sort(v.begin(), v.end(),
+        [](int a, int b) {
+            return a > b;
+        });
+```
 
 ## **Header files to remember**
 

@@ -11,10 +11,21 @@ It allows dynamic size, easy manipulation, and powerful methods.
 
 int main() {
     // Declaration and assignment
-    string s1 = "Hello";
-    string s2("World");
-    string s3 = s1 + " " + s2; // concatenation
-    cout << s3; // Hello World
+    string s1 = "Hello"; // This is known as copy initialization
+    string s2("World"); // This is known as direct initialization
+    string s3{"C++"}; // This is known as direct-list initializaion
+    string s4 = {"Language"}; // This is known as copy-list initialization
+
+    /* Remember these four rules:
+           1. Copy initialization: T a = x; — implicit conversions allowed, explicit constructors prohibited.
+           2. Direct initialization: T a(x); — explicit constructors allowed.
+           3. Direct-list initialization: T a{x}; — explicit constructors       allowed, narrowing prohibited.
+           4. Copy-list initialization: T a = {x}; — explicit constructors prohibited, narrowing prohibited.
+
+    */
+    
+    string s5 = s1 + " " + s2; // concatenation
+    cout << s5; // Hello World
 
 
     // 🔹 Common String Methods
